@@ -1,0 +1,19 @@
+################################################################
+# IOP profiles from compilation of recent studies.
+# directory contains 2 types of profiles:
+# IOP_Nxsd: IOP profiles that are derived from the mean of the compiled studies +/- N multipled of the standard deviation of the compilation
+# IOP_refNxsd: IOP profiles that are dervied from individual studies. Studies are numbered 1:7, listed below. "xsd" is just a placeholder so that the 
+# profiles can be used by the offline routines. Note that for some studies, IOPs are only available for 1,2, or 3 of our phytoplankton functional types 
+# (i.e., not all 4); for phytoplankton functional types missing, the IOPs from the original model (that in "IOP_oldxsd") are used.
+# IOP_oldxsd: IOP profiles originally used by the model:
+
+Studies for "ref" IOP profiles:
+
+1. Dierssen et al., 2006, https://doi.org/10.4319/lo.2006.51.6.2646
+2. Mao et al., 2010, https://doi.org/10.4319/lo.2006.51.6.2646
+3. Moore and Chrisolm, 1999, https://doi.org/10.4319/lo.2006.51.6.2646
+4. Stuart et al., 2000, https://doi.org/10.4319/lo.2006.51.6.2646
+5. Suggett et al., 2004, https://doi.org/10.4319/lo.2006.51.6.2646
+6. Werdell et al., 2014, https://doi.org/10.4319/lo.2006.51.6.2646
+7. Whitmire et al., 2001, https://doi.org/10.4319/lo.2006.51.6.2646
+
